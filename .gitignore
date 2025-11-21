@@ -1,0 +1,25 @@
+# WordPress Plugin .gitignore
+
+# Submission files (not needed in repo)
+SUBMIT_NOW.md
+WORDPRESS_ORG_SUBMISSION.md
+create-submission-zip.ps1
+ai-domain-data-submission.zip
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Editor files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Temporary files
+*.tmp
+*.log
+*.bak
