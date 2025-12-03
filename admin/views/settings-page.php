@@ -2,7 +2,7 @@
 /**
  * Admin settings page view.
  *
- * @package AI_Domain_Data
+ * @package AIDD
  */
 
 // If this file is called directly, abort.

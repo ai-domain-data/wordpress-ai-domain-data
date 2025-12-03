@@ -2,7 +2,7 @@
 /**
  * The admin-specific functionality of the plugin.
  *
- * @package AI_Domain_Data
+ * @package AIDD
  */
 
 // If this file is called directly, abort.

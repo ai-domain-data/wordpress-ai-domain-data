@@ -2,7 +2,7 @@
 /**
  * The core plugin class.
  *
- * @package AI_Domain_Data
+ * @package AIDD
  */
 
 // If this file is called directly, abort.

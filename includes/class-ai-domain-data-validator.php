@@ -2,7 +2,7 @@
 /**
  * Schema validation for AI Domain Data.
  *
- * @package AI_Domain_Data
+ * @package AIDD
  */
 
 // If this file is called directly, abort.
@@ -116,4 +116,3 @@ class AIDD_Validator {
 		);
 	}
 }
-

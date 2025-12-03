@@ -13,7 +13,7 @@
  * Tested up to: 6.8
  * Requires PHP: 7.4
  *
- * @package AI_Domain_Data
+ * @package AIDD
  */
 
 // If this file is called directly, abort.

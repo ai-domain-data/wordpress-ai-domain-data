@@ -2,7 +2,7 @@
 /**
  * Generate AI Domain Data profile from WordPress settings.
  *
- * @package AI_Domain_Data
+ * @package AIDD
  */
 
 // If this file is called directly, abort.

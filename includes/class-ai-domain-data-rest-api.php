@@ -2,7 +2,7 @@
 /**
  * REST API endpoint for domain-profile.json.
  *
- * @package AI_Domain_Data
+ * @package AIDD
  */
 
 // If this file is called directly, abort.
@@ -20,11 +20,12 @@ class AIDD_REST_API {
 	 */
 	public function register_routes() {
 		register_rest_route(
-			'ai-domain-data/v1',
+			'aidd/v1',
 			'/.well-known/domain-profile.json',
 			array(
 				'methods'             => array( 'GET', 'OPTIONS' ),
 				'callback'            => array( $this, 'get_domain_profile' ),
+				// This endpoint is intentionally public - it serves domain profile data that should be accessible to anyone.
 				'permission_callback' => '__return_true',
 			)
 		);
@@ -133,7 +134,7 @@ class AIDD_REST_API {
 	 */
 	public function add_cors_headers( $served, $result, $request, $server ) {
 		// Only add CORS headers for our endpoint.
-		if ( strpos( $request->get_route(), '/ai-domain-data/v1/.well-known/domain-profile.json' ) !== false ) {
+		if ( strpos( $request->get_route(), '/aidd/v1/.well-known/domain-profile.json' ) !== false ) {
 			header( 'Access-Control-Allow-Origin: *' );
 			header( 'Access-Control-Allow-Methods: GET, OPTIONS' );
 			header( 'Access-Control-Allow-Headers: Content-Type' );
