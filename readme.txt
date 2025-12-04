@@ -2,7 +2,7 @@
 Contributors: dylanl3737
 Tags: ai, domain, identity, json, schema.org
 Requires at least: 5.0
-Tested up to: 6.8
+Tested up to: 6.9
 Stable tag: 0.1.1
 Requires PHP: 7.4
 License: GPLv2 or later
